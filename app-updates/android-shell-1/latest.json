@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "channel": "android-shell-1",
-  "bundleId": "74095d0d3ff81ce334fc8cebbf2edee97323a06c3670fc2a45821b202198da66",
-  "url": "https://bibleorbit.org/app-updates/android-shell-1/74095d0d3ff81ce334fc8cebbf2edee97323a06c3670fc2a45821b202198da66.zip",
-  "checksum": "ab95b5fa96d93b4d2c9888096674860eb285be0def894be215cee3f7c743e037",
-  "signature": "PlkFATHKYuDvGg+uj8ALqymqcoMpPE63iRfN8PkPOHLl8cdvlPpb5iDF5NK6ZURwzIA8yUW3AM8y8GqIKXdzFS422UThNYoB3SRUpjGb4Ncl7/tHd55I+HpnaN7qmMbi5X7ThbINg7y+8ynB+2TytzQDn0u3vyOFDybIwaPw9UHgqHc/Vny8BHXM68/asDhSwYfhxXrz7vEV5G9ahZ4rvFR9R+38uBl9WtK6BSjncvRmySiOzYcxntZiEUkAMrFSzIkPS5jCZZvRqSQ4HktKsJn8WOZbmo21LajAbfVZ2pPW1asg0Vl6Q3HnEDg4MrURdPVKIW31RH34qYbuVGU+YhIHOv55SRvx3ExyvHQkPJG2cO7t5g5mj3g7MGMqswB6E7ZGGNj3CUMLpTOxoeGhtkEzkSqEVLYuDUx9HZVjnpxhPyIHQ15VdP6BHIedDCwCky0VCYLWJmetOMS4QUJxWPNfeu24sJFOUQSFZB4EvIFu8KyqoSdHKPqb0SSzgD5d",
+  "bundleId": "76834a03eb2645c2e700dfc759847c141180de727bf040ea48504c1ca8089efc",
+  "url": "https://bibleorbit.org/app-updates/android-shell-1/76834a03eb2645c2e700dfc759847c141180de727bf040ea48504c1ca8089efc.zip",
+  "checksum": "d6d68e76a0c4b340a20e1c3acded64cd174a6f99e3a077ef2c62751730bc815b",
+  "signature": "ZZcdkSqtze89mRAwIBcyRzd2T1Nkiqs8rnxf8uo8PKGvSPnFYNtWe8pqrVKKyZsqDZ+iPw0txgR4dv6TUo69QA10gHsdAisspYbdgfhXfakJJHA5aGSzB+SskCFgqwSc8mofO6WNmSxBR7iXbNNTkd3z/6pvPKfKmrJ5WCqSkhcILD9KzbrtO34pAraGhcbd2IIqRPHHtqIg1a8inXeFwUKqDWApQ48z2omhvuC9zz2XQ1vlcqGEl2A0gcqkAj+laB1j8I5bV7ErpfxbYns5FTZAiwmMsl+m50/IMyCj1h4UJvLePBEFHb6bQyH6H0GshKNqFj8DylZdljgp8ibz/PwjSulKL+31inMlh64OmPf5B0FtY4zd0fr9+Z70JnLZ71tGPA7HXBBs7SH9o6dEIkE5Ymw60sHsNFSU8QuTBRa6sYcjr/Gr2Vbv7nO/JCTjxHal5FEMAvwVEaqiglAJufDEO/YuDDdSLzAkncTaq6GIiZ9YW83V04RgAzpqD6EK",
   "minimumVersionCode": 8
 }
