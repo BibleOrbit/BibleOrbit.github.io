@@ -2,12 +2,12 @@
 <html lang="en"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Bible Orbit — Read the Whole Counsel of God</title>
+  <title>Bible Orbit | Daily Bible Reading Plans and Audio</title>
   <meta name="application-name" content="Bible Orbit">
   <meta name="description" content="Build a lifelong rhythm in Scripture with Bible Orbit: seven reading streams, human-voice audio where available, daily summaries, and reading progress that follows your account across devices.">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png?v=20261024-2">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261024-2">
-  <link rel="canonical" href="https://bibleorbit.org/app/">
+  <link rel="canonical" href="https://bibleorbit.org/">
   <meta property="og:site_name" content="Bible Orbit">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Bible Orbit">
@@ -22,14 +22,11 @@
   <meta name="twitter:description" content="Read the whole counsel of God with a lifelong Scripture rhythm.">
   <meta name="twitter:image" content="https://bibleorbit.org/brand/pilgrim-logo.png?v=20261024-2">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://bibleorbit.org/#website","name":"Bible Orbit","alternateName":"BibleOrbit","url":"https://bibleorbit.org/","image":"https://bibleorbit.org/brand/pilgrim-logo.png","publisher":{"@type":"Organization","name":"Bible Orbit","url":"https://bibleorbit.org/","logo":{"@type":"ImageObject","url":"https://bibleorbit.org/brand/pilgrim-logo.png","width":1024,"height":1024}}}</script>
-  <script>window.location.replace('/app/' + window.location.search + window.location.hash);</script>
-  <style>body{margin:0;background:#f5f9f8;color:#17373b;font-family:system-ui,sans-serif;padding:clamp(24px,7vw,72px)}main{max-width:760px;margin:auto}img{width:88px;height:88px}h1{font-size:clamp(2rem,6vw,3rem);margin:20px 0 12px}p,li{line-height:1.7}a{color:#116b76;font-weight:650}.open-app{display:inline-block;margin:12px 0 24px;padding:12px 20px;border-radius:10px;background:#116b76;color:white;text-decoration:none}nav{display:flex;gap:20px;flex-wrap:wrap;border-top:1px solid #c8dbd9;padding-top:20px}</style>
-</head><body><main>
-  <img src="/brand/pilgrim-logo.svg" alt="Bible Orbit Pilgrim logo">
-  <h1>Bible Orbit</h1>
-  <p>Read the whole counsel of God. Build a lifelong rhythm in Scripture by reading across seven major divisions of the Bible, with human-voice audio where available and concise daily chapter summaries.</p>
-  <ul><li>Read or listen through all seven reading streams.</li><li>Keep your reading history, saved places, and preferences together across devices.</li><li>Revisit completed readings and listen to chapter summaries from your calendar.</li></ul>
-  <p>Sign in with email or Google to save your personal reading progress. When you use Google sign-in, Bible Orbit uses your name and email address to identify your account.</p>
-  <a class="open-app" href="/app/">Open Bible Orbit</a>
-  <nav aria-label="Public information"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="/support/">Support</a></nav>
-</main></body></html>
+<script>
+const query=new URLSearchParams(location.search);
+let returning=false;
+try{ returning=!!localStorage.getItem('sc_user') }catch{}
+if(returning||location.hash||[...query.keys()].some(k=>!/^utm_|^(from|gclid|fbclid)$/i.test(k))){
+ location.replace('/app/'+location.search+location.hash)
+}
+</script><style>body{margin:0;background:#f6f9f6;color:#183c3c;font:17px/1.65 system-ui,sans-serif}main{max-width:720px;margin:auto;padding:clamp(20px,6vw,72px)}a{color:#09636a;text-underline-offset:4px;font-weight:650}a:focus-visible{outline:3px solid #c77d25;outline-offset:4px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}img{display:block}h1,h2{font-family:Georgia,serif;line-height:1.12;letter-spacing:-.025em}h1{font-size:clamp(2.3rem,6vw,3.6rem);margin:32px 0 20px}h2{font-size:1.6rem;margin:32px 0 10px}p{margin:0 0 18px}.open-app{display:inline-block;padding:12px 22px;background:#09636a;color:white;border-radius:10px;text-decoration:none}nav{display:flex;gap:16px;flex-wrap:wrap;border-top:1px solid #bfd5ce;padding-top:20px;margin-top:32px;font-size:.93rem}.guides{display:grid;gap:0;padding:0}.guides a{padding:14px 0;border-bottom:1px solid #bfd5ce;text-decoration:none}.guides a:hover{text-decoration:underline}.guides a:after{content:'→';float:right}</style></head><body><main><a class="brand" href="/"><img src="/brand/pilgrim-logo.svg" width="52" height="52" alt="">Bible Orbit</a><h1>Read the Bible across seven streams</h1><p>Follow a daily Bible reading plan, listen to human narration where available and revisit chapter summaries from your calendar.</p><a class="open-app" href="/app/">Open Bible Orbit</a><h2>Find your reading rhythm</h2><nav class="guides" aria-label="Reading guides"><a href="/bible-reading-plan/">Choose a Bible reading plan</a><a href="/daily-scripture/">Daily Scripture in ten minutes</a><a href="/bible-in-a-year/">How to read the Bible in a year</a></nav><h2>Keep your place</h2><p>Sign in with email or Google to save your reading progress across devices. When you sign in with Google, Bible Orbit uses your name and email address to identify your account.</p><nav aria-label="Public information"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/">Support</a></nav></main></body></html>

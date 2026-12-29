@@ -2,6 +2,15 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <!-- orbit-search -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&amp;display=swap">
+    <script>
+      if (Array.from(new URLSearchParams(location.search).keys()).some(key => /^(admin|code|access_token|token|reset|error)$/i.test(key))) {
+        const tag=document.createElement('meta');
+        tag.name='robots';tag.content='noindex,follow';document.head.append(tag);
+      }
+    </script>
     <script>
       // Restore appearance before styles paint, not after React mounts.
       try {
@@ -52,6 +61,6 @@
     <link rel="stylesheet" crossorigin href="/app/assets/index-DPPSKQRZ.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><main style="max-width:36rem;margin:10vh auto;padding:1.5rem;font:1rem/1.6 system-ui"><h1>Bible Orbit</h1><p>Read Scripture across seven streams, listen to chapters and track your daily progress.</p><a href="/bible-reading-plan/">Explore the reading plan</a><noscript><p>Enable JavaScript to open the reader.</p></noscript></main></div>
   </body>
 </html>
