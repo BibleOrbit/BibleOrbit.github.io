@@ -1,0 +1,13 @@
+.bo-analytics-choice{position:fixed;left:max(.7rem,env(safe-area-inset-left));bottom:max(.65rem,env(safe-area-inset-bottom));font:14px/1.4 system-ui,sans-serif;z-index:110;width:min(360px,calc(100vw - 1.4rem));color:#183c3c;box-sizing:border-box}
+body:has(#root) .bo-analytics-choice{bottom:calc(4.4rem + env(safe-area-inset-bottom))}
+.bo-analytics-choice button,.bo-analytics-choice a{font:inherit}
+.bo-analytics-toggle{border:1px solid #aac7c6;border-radius:999px;background:#f7faf7;color:#183c3c;padding:.45rem .8rem;min-height:38px;cursor:pointer;box-shadow:0 2px 8px #0002}
+.bo-analytics-panel{margin:.4rem 0 0;background:#f7faf7;border:1px solid #aac7c6;border-radius:12px;box-shadow:0 4px 16px #0003;padding:.8rem 1rem;max-height:min(42vh,320px);overflow:auto}
+.bo-analytics-panel strong{font-size:1rem}.bo-analytics-panel p{font:inherit;margin:.5rem 0}
+.bo-analytics-buttons{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;margin:.7rem 0}
+.bo-analytics-buttons button{min-height:44px;padding:.5rem;border:1px solid #598f8e;border-radius:8px;background:#fff;color:#163e3e;cursor:pointer;font-weight:650}
+.bo-analytics-buttons button[aria-pressed="true"]{outline:2px solid #237e79;outline-offset:1px}
+.bo-analytics-buttons button:disabled{opacity:.5;cursor:not-allowed}
+.bo-analytics-choice a{color:#09636a;text-decoration:underline;text-underline-offset:2px}
+.bo-analytics-choice button:focus-visible,.bo-analytics-choice a:focus-visible{outline:3px solid #237e79;outline-offset:3px}
+.bo-analytics-choice.bo-analytics-inline{position:static;width:auto;margin:1rem 0;z-index:auto}.bo-analytics-inline .bo-analytics-panel{max-height:none;box-shadow:none}
