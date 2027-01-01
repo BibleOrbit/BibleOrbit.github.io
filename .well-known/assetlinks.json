@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.bible.orbit",
+      "sha256_cert_fingerprints": [
+        "B0:31:77:EF:A8:12:DE:92:25:49:78:74:5D:03:12:44:BC:53:A5:46:E9:5A:FD:09:15:9A:3D:60:05:16:4F:BD"
+      ]
+    }
+  }
+]
